@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="0.6"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="none"/>
+  <circle cx="48" cy="48" r="44" fill="#003BFF" />
+
+  <!-- faint blue dots around -->
+  <circle cx="68" cy="34" r="4.5" fill="#2F66FF" opacity="0.35" />
+  <circle cx="56" cy="24" r="4.5" fill="#2F66FF" opacity="0.35" />
+  <circle cx="40" cy="22" r="4.5" fill="#2F66FF" opacity="0.35" />
+  <circle cx="26" cy="34" r="4.5" fill="#2F66FF" opacity="0.35" />
+  <circle cx="28" cy="62" r="4.5" fill="#2F66FF" opacity="0.35" />
+  <circle cx="40" cy="74" r="4.5" fill="#2F66FF" opacity="0.35" />
+  <circle cx="56" cy="76" r="4.5" fill="#2F66FF" opacity="0.35" />
+  <circle cx="70" cy="62" r="4.5" fill="#2F66FF" opacity="0.35" />
+
+  <!-- white nodes and connectors -->
+  <!-- top pair -->
+  <circle cx="36" cy="26" r="4.5" fill="#fff" />
+  <circle cx="60" cy="26" r="4.5" fill="#fff" />
+  <line x1="36" y1="26" x2="60" y2="26" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+
+  <!-- middle connector with node -->
+  <circle cx="36" cy="46" r="5" fill="#fff" />
+  <circle cx="52" cy="46" r="5" fill="#fff" />
+  <line x1="36" y1="46" x2="52" y2="46" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+
+  <!-- bottom pair with angled connector -->
+  <circle cx="36" cy="66" r="5" fill="#fff" />
+  <circle cx="60" cy="66" r="5" fill="#fff" />
+  <line x1="36" y1="66" x2="54" y2="58" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+  <line x1="54" y1="58" x2="60" y2="66" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+
+</svg>
